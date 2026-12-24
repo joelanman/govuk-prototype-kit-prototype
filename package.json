@@ -1,15 +1,12 @@
 {
   "scripts": {
     "dev": "node node_modules/govuk-prototype-kit/bin/cli dev",
-    "serve": "node node_modules/govuk-prototype-kit/bin/cli serve'",
+    "serve": "node node_modules/govuk-prototype-kit/bin/cli serve",
     "start": "node node_modules/govuk-prototype-kit/bin/cli start"
   },
   "dependencies": {
-    "@govuk-prototype-kit/common-templates": "2.0.1",
-    "govuk-frontend": "^5.11.1",
-    "govuk-prototype-kit": "^13.18.0"
-  },
-  "overrides": {
-    "sass": "1.77.6"
+    "@govuk-prototype-kit/common-templates": "3.0.1",
+    "govuk-frontend": "6.6.0",
+    "govuk-prototype-kit": "14.0.6"
   }
 }
